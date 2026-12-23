@@ -1,0 +1,25 @@
+name: Suggest a feature
+description: Something is missing or could be easier.
+labels: ["type: wish"]
+body:
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - pebbles
+        - Dicticus (Mac)
+        - Dicticus (iPhone)
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: In which situation do you miss it?
+      description: Describe what you were trying to do. That says more than a proposed solution. Issues are public, so leave out anything personal.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea, if you have one
